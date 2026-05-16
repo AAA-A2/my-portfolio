@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aung Min Thant | Business Analyst Portfolio</title>
+  <meta name="description"
+    content="Business Analyst & CS student skilled in requirements gathering, Agile, SQL, Python, and AI integration. Based in Yangon, Myanmar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">AMT<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Hire Me</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">👋 Hello, I'm</p>
+      <h1 class="hero-name">Aung Min Thant</h1>
+      <div class="hero-title-wrap">
+        <span class="hero-role">Business Analyst</span>
+        <span class="hero-divider">·</span>
+        <span class="hero-sub">CS Student @ University of Roehampton</span>
+      </div>
+      <p class="hero-summary">
+        Bridging business needs and technical solutions through data-driven thinking,
+        Agile methodologies, and full-stack development expertise.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-links">
+        <a href="https://github.com/aungminthant9" target="_blank" rel="noopener" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+          </svg>
+        </a>
+        <a href="mailto:aungminthant1357@gmail.com" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+        </a>
+        <a href="https://aungminthant.vercel.app" target="_blank" rel="noopener" title="Live Site">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="2" y1="12" x2="22" y2="12" />
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-label">About Me</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Where Business Thinking <span class="gradient-text">Meets Technical Depth</span>
+          </h2>
+          <p>I'm a final-year Computer Science student at the <strong>University of Roehampton, London</strong> and a
+            trained Business Analyst currently completing an <strong>8-month Technology Associate apprenticeship at
+              Lithan Singapore</strong>.</p>
+          <p>My edge is rare: I can gather requirements from stakeholders, document user stories and process flows,
+            <em>and</em> then actually build the solution — from database design to front-end deployment. I thrive in
+            Agile/Scrum environments and believe every technical decision should tie back to measurable business value.
+          </p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Projects Shipped</span></div>
+            <div class="stat"><span class="stat-num">8mo</span><span class="stat-label">BA Apprenticeship</span></div>
+            <div class="stat"><span class="stat-num">7+</span><span class="stat-label">Certifications</span></div>
+          </div>
+        </div>
+        <div class="about-card glass-card">
+          <h3>Core Competencies</h3>
+          <ul class="competency-list">
+            <li><span class="comp-icon">📋</span> Requirements Gathering & Documentation</li>
+            <li><span class="comp-icon">🔄</span> Agile / Scrum Project Management</li>
+            <li><span class="comp-icon">🗺️</span> Process Mapping & User Stories</li>
+            <li><span class="comp-icon">📊</span> Data Analysis (SQL, Python, Pandas)</li>
+            <li><span class="comp-icon">🎨</span> UI Planning</li>
+            <li><span class="comp-icon">🤖</span> AI Integration & ML</li>
+            <li><span class="comp-icon">🧪</span> Test Case Writing & QA</li>
+            <li><span class="comp-icon">🌐</span> Full-Stack Development</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <div class="section-label">Experience</div>
+      <h2 class="section-title">Professional <span class="gradient-text">Journey</span></h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Technology Associate</h3>
+                <p class="timeline-company">Lithan · Singapore (Remote) · Apprenticeship</p>
+              </div>
+              <span class="timeline-date">Aug 2025 – Mar 2026</span>
+            </div>
+            <ul class="timeline-points">
+              <li>Contributed as a <strong>Business Analyst</strong> on <em>Agentic CRM</em> — an internal product built
+                for a client in the lead management industry, as part of an 8-month technology apprenticeship at Lithan
+                Singapore.</li>
+              <li>Conducted requirements gathering sessions; translated needs into functional specs, user stories, and
+                process flowcharts.</li>
+              <li>Assisted in database design, UI planning (Figma), and writing test cases to validate delivered
+                features.</li>
+              <li>Utilized <strong>ClickUp</strong> for project tracking; ensured clear visibility across the team.</li>
+              <li>Collaborated in a remote, cross-cultural environment demonstrating strong stakeholder communication.
+              </li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Business Analysis</span>
+              <span class="tag">Figma</span>
+              <span class="tag">ClickUp</span>
+              <span class="tag">Agile/Scrum</span>
+              <span class="tag">CRM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-label">Projects</div>
+      <h2 class="section-title">Featured <span class="gradient-text">Work</span></h2>
+      <div class="projects-grid">
+
+        <!-- SoulSync -->
+        <div class="project-card glass-card reveal featured">
+          <div class="project-badge">🏆 Final Year Project</div>
+          <div class="project-header">
+            <h3>SoulSync</h3>
+            <p class="project-tagline">AI-Enhanced Social Discovery Platform</p>
+          </div>
+          <p class="project-desc">
+            Defined system requirements, user flows, and feature specs for a full-stack social discovery platform.
+            Built end-to-end — from requirements to deployment — integrating AI for compatibility scoring, message
+            moderation, and creative writing tools via Groq SDK &amp; Llama models.
+          </p>
+          <div class="project-highlights">
+            <div class="highlight"><span>📊</span> Admin analytics dashboard</div>
+            <div class="highlight"><span>💰</span> Credit &amp; points economy design</div>
+            <div class="highlight"><span>🛡️</span> Safety moderation system</div>
+            <div class="highlight"><span>✅</span> Jest &amp; Supertest unit tests</div>
+          </div>
+          <div class="tag-row">
+            <span class="tag tag-blue">Next.js 16</span>
+            <span class="tag tag-blue">React 19</span>
+            <span class="tag tag-blue">TypeScript</span>
+            <span class="tag tag-blue">Node.js</span>
+            <span class="tag tag-blue">Supabase</span>
+            <span class="tag tag-blue">Groq SDK</span>
+          </div>
+          <div class="project-links">
+            <a href="https://soul-sync-social-discovery-platform.vercel.app" target="_blank" rel="noopener"
+              class="btn btn-primary btn-sm">🌐 Live Demo</a>
+            <a href="https://github.com/aungminthant9/SoulSync-Social-Discovery-Platform" target="_blank" rel="noopener"
+              class="btn btn-ghost btn-sm">GitHub</a>
+          </div>
+        </div>
+
+        <!-- LifeSync -->
+        <div class="project-card glass-card reveal">
+          <div class="project-badge">🎓 School Project</div>
+          <div class="project-header">
+            <h3>LifeSync</h3>
+            <p class="project-tagline">Meals on Wheels Web Application</p>
+          </div>
+          <p class="project-desc">
+            Gathered and analysed stakeholder requirements for a Laravel-based food delivery platform serving elderly
+            users.
+            Coordinated a 4-person team using ClickUp and Git, delivering features including meal planning,
+            donation integration, and real-time delivery tracking.
+          </p>
+          <div class="project-highlights">
+            <div class="highlight"><span>👥</span> Team of 4 — Full-Stack Dev</div>
+            <div class="highlight"><span>🗂️</span> ClickUp task management</div>
+            <div class="highlight"><span>🍽️</span> Meal planning + donation features</div>
+            <div class="highlight"><span>📍</span> Real-time delivery tracking</div>
+          </div>
+          <div class="tag-row">
+            <span class="tag tag-green">React.js</span>
+            <span class="tag tag-green">JavaScript</span>
+            <span class="tag tag-green">ClickUp</span>
+            <span class="tag tag-green">Git</span>
+          </div>
+          <div class="project-links">
+            <a href="https://youtu.be/7PQVDmd87-A?si=RwC_qWaxuha4hsah" target="_blank" rel="noopener"
+              class="btn btn-primary btn-sm">▶ Demo Video</a>
+            <a href="https://github.com/aungminthant9/LifeSync" target="_blank" rel="noopener"
+              class="btn btn-ghost btn-sm">GitHub</a>
+          </div>
+        </div>
+
+        <!-- Car Sale App -->
+        <div class="project-card glass-card reveal">
+          <div class="project-badge">🎓 School Project</div>
+          <div class="project-header">
+            <h3>Used Car Sale Portal</h3>
+            <p class="project-tagline">Full-Stack Car Marketplace</p>
+          </div>
+          <p class="project-desc">
+            Built a Laravel-powered used car marketplace with full CRUD operations, user authentication,
+            and a clean listings interface. Demonstrates ability to translate marketplace business requirements
+            into a structured, database-driven web application.
+          </p>
+          <div class="project-highlights">
+            <div class="highlight"><span>🚗</span> Car listings & search</div>
+            <div class="highlight"><span>🔐</span> User authentication</div>
+            <div class="highlight"><span>🗄️</span> Database-driven architecture</div>
+            <div class="highlight"><span>🎨</span> Blade + Tailwind CSS UI</div>
+          </div>
+          <div class="tag-row">
+            <span class="tag tag-purple">Laravel</span>
+            <span class="tag tag-purple">PHP</span>
+            <span class="tag tag-purple">Blade</span>
+            <span class="tag tag-purple">MySQL</span>
+            <span class="tag tag-purple">Tailwind CSS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://youtu.be/z33xW9uMv1Y?si=KMHKftc2eRORB84_" target="_blank" rel="noopener"
+              class="btn btn-primary btn-sm">▶ Demo Video</a>
+            <a href="https://github.com/aungminthant9/car_sale_app" target="_blank" rel="noopener"
+              class="btn btn-ghost btn-sm">GitHub</a>
+          </div>
+        </div>
+
+        <!-- AI Image Editing -->
+        <div class="project-card glass-card reveal">
+          <div class="project-badge">🤖 AI Course Project</div>
+          <div class="project-header">
+            <h3>AI Image Editing via Prompt</h3>
+            <p class="project-tagline">Natural Language Image Processing Tool</p>
+          </div>
+          <p class="project-desc">
+            Collaborated on an AI-powered image editing tool that processes natural-language prompts to perform
+            automated edits (e.g., "change brightness to 50%", "crop the image"). Collected, cleaned, and annotated
+            datasets with paired text descriptions to ensure data quality for model training.
+          </p>
+          <div class="project-highlights">
+            <div class="highlight"><span>🧹</span> Data preprocessing & annotation</div>
+            <div class="highlight"><span>💬</span> Natural language prompt parsing</div>
+            <div class="highlight"><span>👥</span> Team of 4 — Data Preprocessor</div>
+            <div class="highlight"><span>🏫</span> Simbolo AI Course</div>
+          </div>
+          <div class="tag-row">
+            <span class="tag tag-orange">Python</span>
+            <span class="tag tag-orange">Machine Learning</span>
+            <span class="tag tag-orange">Data Annotation</span>
+            <span class="tag tag-orange">NLP</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-label">Skills</div>
+      <h2 class="section-title">Technical <span class="gradient-text">Toolkit</span></h2>
+      <div class="skills-grid">
+        <div class="skill-group glass-card reveal">
+          <div class="skill-icon">📋</div>
+          <h3>Business Analysis</h3>
+          <div class="skill-tags">
+            <span class="stag">Requirements Gathering</span>
+            <span class="stag">Process Mapping</span>
+            <span class="stag">User Stories</span>
+            <span class="stag">Flowcharts</span>
+            <span class="stag">Test Case Writing</span>
+            <span class="stag">Stakeholder Mgmt</span>
+            <span class="stag">Agile/Scrum</span>
+            <span class="stag">Documentation</span>
+          </div>
+        </div>
+        <div class="skill-group glass-card reveal">
+          <div class="skill-icon">📊</div>
+          <h3>Data & Analytics</h3>
+          <div class="skill-tags">
+            <span class="stag">SQL</span>
+            <span class="stag">Python</span>
+            <span class="stag">Pandas</span>
+            <span class="stag">NumPy</span>
+            <span class="stag">Data Visualization</span>
+            <span class="stag">PostgreSQL</span>
+            <span class="stag">MySQL</span>
+            <span class="stag">MongoDB</span>
+          </div>
+        </div>
+        <div class="skill-group glass-card reveal">
+          <div class="skill-icon">🛠️</div>
+          <h3>Tools & Platforms</h3>
+          <div class="skill-tags">
+            <span class="stag">ClickUp</span>
+            <span class="stag">Figma</span>
+            <span class="stag">Git / GitHub</span>
+            <span class="stag">REST APIs</span>
+            <span class="stag">Socket.IO</span>
+            <span class="stag">Power Apps</span>
+            <span class="stag">Notion</span>
+          </div>
+        </div>
+        <div class="skill-group glass-card reveal">
+          <div class="skill-icon">🤖</div>
+          <h3>AI / ML</h3>
+          <div class="skill-tags">
+            <span class="stag">Machine Learning</span>
+            <span class="stag">Groq SDK</span>
+            <span class="stag">Llama Models</span>
+            <span class="stag">AI Integration</span>
+          </div>
+        </div>
+        <div class="skill-group glass-card reveal">
+          <div class="skill-icon">💻</div>
+          <h3>Development</h3>
+          <div class="skill-tags">
+            <span class="stag">React.js</span>
+            <span class="stag">Next.js</span>
+            <span class="stag">TypeScript</span>
+            <span class="stag">Node.js</span>
+            <span class="stag">PHP Laravel</span>
+            <span class="stag">HTML5</span>
+            <span class="stag">CSS3</span>
+            <span class="stag">Tailwind CSS</span>
+          </div>
+        </div>
+        <div class="skill-group glass-card reveal">
+          <div class="skill-icon">☁️</div>
+          <h3>Cloud & DevOps</h3>
+          <div class="skill-tags">
+            <span class="stag">AWS (Cloud Practitioner)</span>
+            <span class="stag">Supabase</span>
+            <span class="stag">Vercel</span>
+            <span class="stag">Render</span>
+            <span class="stag">DevOps Fundamentals</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-label">Education</div>
+      <h2 class="section-title">Academic <span class="gradient-text">Background</span></h2>
+      <div class="edu-grid">
+        <div class="edu-card glass-card reveal">
+          <div class="edu-year">2025 – 2026</div>
+          <div class="edu-degree">BSc Computer Science (Final Year)</div>
+          <div class="edu-school">University of Roehampton, London, UK</div>
+        </div>
+        <div class="edu-card glass-card reveal">
+          <div class="edu-year">2024 – 2025</div>
+          <div class="edu-degree">BTEC Pearson Level 4 & 5 HND in Computing</div>
+          <div class="edu-school">Lithan EduClaaS Academy</div>
+        </div>
+        <div class="edu-card glass-card reveal">
+          <div class="edu-year">2022</div>
+          <div class="edu-degree">BTEC Pearson Level 3 Diploma in IT</div>
+          <div class="edu-school">Lithan EduClaaS Academy</div>
+        </div>
+        <div class="edu-card glass-card reveal">
+          <div class="edu-year">2019 – 2020</div>
+          <div class="edu-degree">High School Diploma (Graduated with Honors)</div>
+          <div class="edu-school">Family Private High School</div>
+        </div>
+      </div>
+
+      <div class="section-label" style="margin-top:4rem;">Certifications</div>
+      <h2 class="section-title" style="margin-bottom:2rem;">Certifications & <span class="gradient-text">Courses</span>
+      </h2>
+      <div class="cert-list">
+        <div class="cert-item glass-card reveal"><span class="cert-icon">☁️</span>
+          <div><strong>AWS Cloud Practitioner Essentials</strong><span>Amazon Web Services · Feb 2026</span></div>
+        </div>
+        <div class="cert-item glass-card reveal"><span class="cert-icon">⚙️</span>
+          <div><strong>DevOps Prerequisite Course</strong><span>KodeKloud · Mar 2026</span></div>
+        </div>
+        <div class="cert-item glass-card reveal"><span class="cert-icon">🎓</span>
+          <div><strong>International Level 5 HND in Information Technology</strong><span>Pearson BTEC · 2024</span>
+          </div>
+        </div>
+        <div class="cert-item glass-card reveal"><span class="cert-icon">⚛️</span>
+          <div><strong>Next.js and React.js Course</strong><span>2024</span></div>
+        </div>
+        <div class="cert-item glass-card reveal"><span class="cert-icon">🗄️</span>
+          <div><strong>SQL Complete Course</strong><span>2024</span></div>
+        </div>
+        <div class="cert-item glass-card reveal"><span class="cert-icon">📈</span>
+          <div><strong>NumPy, Pandas & Data Visualization Course</strong><span>2024</span></div>
+        </div>
+        <div class="cert-item glass-card reveal"><span class="cert-icon">🤖</span>
+          <div><strong>Introduction to AI and Machine Learning</strong><span>2023</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-label">Contact</div>
+      <h2 class="section-title">Let's <span class="gradient-text">Work Together</span></h2>
+      <p class="contact-intro">I'm actively seeking Business Analyst roles and open to exciting opportunities. Let's
+        connect!</p>
+      <div class="contact-grid">
+        <a href="mailto:aungminthant1357@gmail.com" class="contact-card glass-card reveal">
+          <div class="contact-card-icon">✉️</div>
+          <strong>Email</strong>
+          <span>aungminthant1357@gmail.com</span>
+        </a>
+        <a href="tel:+959960171575" class="contact-card glass-card reveal">
+          <div class="contact-card-icon">📞</div>
+          <strong>Phone</strong>
+          <span>+959-960-171-575</span>
+        </a>
+        <a href="https://github.com/aungminthant9" target="_blank" rel="noopener"
+          class="contact-card glass-card reveal">
+          <div class="contact-card-icon">💻</div>
+          <strong>GitHub</strong>
+          <span>github.com/aungminthant9</span>
+        </a>
+        <div class="contact-card glass-card reveal">
+          <div class="contact-card-icon">📍</div>
+          <strong>Location</strong>
+          <span>Yangon, Myanmar</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Aung Min Thant · Built with passion</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
